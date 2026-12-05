@@ -940,6 +940,11 @@ static void osdElementCoreTemperature(osdElementParms_t *element)
 }
 #endif // USE_ADC_INTERNAL
 
+static void osdBatteryTemperature(osdElementParms_t *element)
+{
+    tfp_sprintf(element->buff, "C%c%3d%c", SYM_TEMPERATURE, osdConvertTemperatureToSelectedUnit(getCoreTemperatureCelsius()), osdGetTemperatureSymbolForSelectedUnit());
+}
+
 static void osdBackgroundCameraFrame(osdElementParms_t *element)
 {
     static enum {TOP, MIDDLE, BOTTOM} renderPhase = TOP;
