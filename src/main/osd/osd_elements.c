@@ -2321,6 +2321,7 @@ const osdElementDrawFn osdElementDrawFunction[OSD_ITEM_COUNT] = {
 #ifdef USE_ADC_INTERNAL
     [OSD_CORE_TEMPERATURE]        = osdElementCoreTemperature,
 #endif
+    [OSD_Battery_TEMPERATURE]     = osdElementBatteryTemperature,
     [OSD_ANTI_GRAVITY]            = osdElementAntiGravity,
 #ifdef USE_ACC
     [OSD_G_FORCE]                 = osdElementGForce,
